@@ -10,11 +10,13 @@
 Two free skills for [Claude Code](https://claude.com/claude-code) that run inside **your own Claude session**:
 no API key for the writing, no extra model bill.
 
-### Want the finished video too?
+### Want the finished video, uploaded?
 
-**Full pack (coming soon on Gumroad): one command from topic to a finished 9:16 Short.**
-Adds AI images, word-level timing, the Remotion render with captions and camera moves, and the `/yt-ai`
-orchestrator. About $0.12 a video.
+**[yt-ai Pro](https://singhaniruddh.gumroad.com/l/yt-ai-pro)** takes the same script all the way to a
+finished 1080x1920 Short: AI pictures, word-timed captions, the render, and upload to your YouTube
+channel with the AI-content label set. Add a schedule and it makes and uploads videos on the days you
+pick. Topic ideas and weekly reports from your own channel's numbers are included, plus an installer
+for Mac and Windows. One payment, no subscription: it runs on your computer with your own Claude plan.
 
 ---
 
@@ -54,5 +56,5 @@ to `prompts/notes.md`. Change formats, hook rules, voice and pace in `yt-ai.conf
 
 ---
 
-Licence: MIT (this lite version). The full pack is licensed separately for personal and commercial use,
-without resale. It is coming soon on Gumroad.
+Licence: MIT (this lite version). [yt-ai Pro](https://singhaniruddh.gumroad.com/l/yt-ai-pro) is licensed
+separately for personal and commercial use, without resale.
